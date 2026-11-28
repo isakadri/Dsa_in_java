@@ -6,6 +6,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/isakadri/Dsa_in_java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0560-subarray-sum-equals-k](https://github.com/isakadri/Dsa_in_java/tree/master/0560-subarray-sum-equals-k) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/isakadri/Dsa_in_java/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## String
 |  |
 | ------- |
@@ -21,6 +22,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/isakadri/Dsa_in_java/tree/master/0003-longest-substring-without-repeating-characters) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/isakadri/Dsa_in_java/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Math
 |  |
 | ------- |
@@ -43,6 +45,7 @@
 | [0198-house-robber](https://github.com/isakadri/Dsa_in_java/tree/master/0198-house-robber) |
 | [0560-subarray-sum-equals-k](https://github.com/isakadri/Dsa_in_java/tree/master/0560-subarray-sum-equals-k) |
 | [0746-min-cost-climbing-stairs](https://github.com/isakadri/Dsa_in_java/tree/master/0746-min-cost-climbing-stairs) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/isakadri/Dsa_in_java/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Trie
 |  |
 | ------- |
