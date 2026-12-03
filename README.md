@@ -48,6 +48,7 @@
 | [0238-product-of-array-except-self](https://github.com/isakadri/Dsa_in_java/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/isakadri/Dsa_in_java/tree/master/0560-subarray-sum-equals-k) |
 | [0746-min-cost-climbing-stairs](https://github.com/isakadri/Dsa_in_java/tree/master/0746-min-cost-climbing-stairs) |
+| [2016-maximum-difference-between-increasing-elements](https://github.com/isakadri/Dsa_in_java/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/isakadri/Dsa_in_java/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Trie
 |  |
